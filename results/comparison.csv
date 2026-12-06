@@ -1,0 +1,4 @@
+strategy,view_1,view_2,best_epoch,test_accuracy,test_macro_f1
+physical,"rel_x, rel_y, dist_origin","dx, dy, speed, tangential_acc, cos_turn",28,0.8133,0.8086
+random,"dx, dy, speed","rel_x, rel_y, tangential_acc, dist_origin, cos_turn",28,0.8117,0.8088
+correlation,"rel_y, dy","rel_x, dx, speed, tangential_acc, dist_origin, cos_turn",28,0.8267,0.8227
